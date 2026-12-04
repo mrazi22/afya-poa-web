@@ -1,0 +1,23 @@
+/* Patient theme: the Warm Consumer App tokens from DESIGN.md. System fonts only. */
+.patient {
+  --ground: #fbf3ec;
+  --card: #ffffff;
+  --ink: #1f2937;
+  --mute: #566070;
+  --act: #c73e1a;
+  --act-down: #a53215;
+
+  min-height: 100vh;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: ui-rounded, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.patient main {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
