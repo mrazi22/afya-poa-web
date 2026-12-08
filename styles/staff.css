@@ -1,0 +1,27 @@
+/* Staff theme: the Triage Tag Board tokens from DESIGN.md. System fonts, with the numerals face
+   first in its own variable. Barlow Condensed is not loaded yet: it has to be self-hosted (never
+   linked from Google Fonts) before the staff screens are built, until then the fallbacks show. */
+.staff {
+  --paper: #eef0f2;
+  --card: #ffffff;
+  --edge: #d5dadf;
+  --dash: #c3c9d0;
+  --strip: #f7f8f9;
+  --ink: #18202a;
+  --mute: #59636e;
+  --slate: #2b3440;
+  --console-rail: #151b23;
+  --red: #c8372d;
+  --amber: #e3a21a;
+  --amber-ink: #1b1400;
+  --green: #2e7d5b;
+  --grey: #5b6672;
+  --num: "Barlow Condensed", Bahnschrift, "Roboto Condensed", "Arial Narrow", system-ui, sans-serif;
+
+  min-height: 100vh;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.45;
+}
