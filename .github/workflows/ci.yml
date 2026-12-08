@@ -38,10 +38,7 @@ jobs:
         if: steps.app.outputs.present == 'true'
         run: npm run lint --if-present
 
-      - name: Type check
-        if: steps.app.outputs.present == 'true'
-        run: npx tsc --noEmit
-
+      # next build also type-checks, using the route types it generates.
       - name: Build
         if: steps.app.outputs.present == 'true'
         run: npm run build
